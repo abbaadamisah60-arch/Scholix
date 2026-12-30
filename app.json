@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Scholix",
+    "slug": "scholix",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F7F6FF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.scholix.learning"
+    },
+    "android": {
+      "package": "com.scholix.learning",
+      "adaptiveIcon": {
+        "backgroundColor": "#6D4AFF"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
