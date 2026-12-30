@@ -18,9 +18,6 @@
         "backgroundColor": "#6D4AFF"
       },
       "edgeToEdgeEnabled": true
-    },
-    "plugins": [
-      "expo-font"
-    ]
+    }
   }
 }
